@@ -1,0 +1,42 @@
+[
+  {
+    "version": "0.1.0-beta.20",
+    "assets": [
+      {
+        "name": "Heard_0.1.0-beta.20_x64-setup.exe",
+        "size": 4109833,
+        "sha256": "9a937086ca721309c18f97629c9530742f84d6fe39a08548032dce212b069e35"
+      },
+      {
+        "name": "Heard_0.1.0-beta.20_x64-portable.zip",
+        "size": 5754666,
+        "sha256": "30447b9165405f53981c000958b300d9587ecf7562028c4b5519384e326bba77"
+      },
+      {
+        "name": "Heard_0.1.0-beta.20_android-arm64.apk",
+        "size": 17225886,
+        "sha256": "1a0d7ea27309d98f5e8f003cc5899d8a6b61e68b5a0d9bb0615ff75b7c7d9f74"
+      },
+      {
+        "name": "Heard_0.1.0-beta.20_amd64.AppImage",
+        "size": 85522936,
+        "sha256": "6aa611d1bf1d0852d32f86f5e337fb804fc7ba9c2289aa1d66bd657adabec675"
+      },
+      {
+        "name": "Heard_0.1.0-beta.20_amd64.deb",
+        "size": 7266002,
+        "sha256": "10d81288f769d6e0d39fc18b88c8265a8ad3ef86bae2fdc1defb2bd0bec2d716"
+      },
+      {
+        "name": "latest.json",
+        "size": 2450,
+        "sha256": "d1e98acec0cee3e7494735e702ed809389b67ca7789fc66e9682d52d8b07772a"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 582,
+        "sha256": "62271156a767937ca4a8dfae35b959568d76fc459613ca5654c9e2ebb7e884c1"
+      }
+    ]
+  }
+]
