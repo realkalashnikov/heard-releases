@@ -1,41 +1,41 @@
 [
   {
-    "version": "0.1.0-beta.38",
+    "version": "0.1.0-beta.39",
     "assets": [
       {
-        "name": "Heard_0.1.0-beta.38_x64-setup.exe",
-        "size": 4159019,
-        "sha256": "e21e120505e80c821e20c187cb5b57e6ebdd41a08106fe744eafb87a0b96da8d"
+        "name": "Heard_0.1.0-beta.39_x64-setup.exe",
+        "size": 4154117,
+        "sha256": "42bd875a943bbfcc27f3a599434da2a1e3ca6ab5f0a7953da83f54c5057cfd5b"
       },
       {
-        "name": "Heard_0.1.0-beta.38_x64-portable.zip",
-        "size": 5801196,
-        "sha256": "7b4c4cebc97e9a3ca03cf44de81870929f8bdce92840be3df759d654560fcb5b"
+        "name": "Heard_0.1.0-beta.39_x64-portable.zip",
+        "size": 5794792,
+        "sha256": "fb73e17e5aab6563512ae7f8700071724029c49583def5b2c4ff4684ae814f35"
       },
       {
-        "name": "Heard_0.1.0-beta.38_android-arm64.apk",
-        "size": 17457005,
-        "sha256": "63ce7e7c07c0884790c4837b458f869e2cc06ec448ff925e54004e199511040e"
+        "name": "Heard_0.1.0-beta.39_android-arm64.apk",
+        "size": 17448813,
+        "sha256": "53acad7a9ea52c21039ececf54026124028e975872f75b35fa819fdd0b5d7e20"
       },
       {
-        "name": "Heard_0.1.0-beta.38_amd64.AppImage",
-        "size": 85592568,
-        "sha256": "19b1179312ed874083aff85e7cda2aa41095e9201a8dec617cb9e18c7fc82d1d"
+        "name": "Heard_0.1.0-beta.39_amd64.AppImage",
+        "size": 85588472,
+        "sha256": "27acf455ade291c911f419fd0a1191e0ee5341255596ca66d13910a348a07b73"
       },
       {
-        "name": "Heard_0.1.0-beta.38_amd64.deb",
-        "size": 7321914,
-        "sha256": "91eebb6ec995e6a03ba5ddb70a7a5f1459ed07b1fdadca4ecf4acad8c3171af5"
+        "name": "Heard_0.1.0-beta.39_amd64.deb",
+        "size": 7317920,
+        "sha256": "5bfedc03f9bbad90eca5bbfb57af48a445fd3378cdc8cdcec0d67881804dcf5c"
       },
       {
         "name": "latest.json",
         "size": 2450,
-        "sha256": "cbe9140dee4ea1cc4130d62ad0b2907a18f59c3cc4c4e9625c0f4ec1d26f2722"
+        "sha256": "dc99f5ac3d441872125fd2e4aa63d0e27b9cff5c9475ecce6ce1e7c184c13ac4"
       },
       {
         "name": "SHA256SUMS.txt",
         "size": 582,
-        "sha256": "2842791f2ec989053b8f66b7b76e5e344d370e4c64df4011831d035c116d5f52"
+        "sha256": "1a3bea7ea98d13c53683e7cd31d64f5d73bb01a0f0bee72614c9cc8a2305167c"
       }
     ]
   }
