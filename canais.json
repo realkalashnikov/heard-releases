@@ -1,41 +1,46 @@
 [
   {
-    "version": "0.1.0-beta.39",
+    "version": "0.1.0-beta.40",
     "assets": [
       {
-        "name": "Heard_0.1.0-beta.39_x64-setup.exe",
-        "size": 4154117,
-        "sha256": "42bd875a943bbfcc27f3a599434da2a1e3ca6ab5f0a7953da83f54c5057cfd5b"
+        "name": "Heard_0.1.0-beta.40_x64-setup.exe",
+        "size": 4118840,
+        "sha256": "d0b4f920a9125815bbc80718232ddcffb4b63b50e250c398e8b9b82e2721a919"
       },
       {
-        "name": "Heard_0.1.0-beta.39_x64-portable.zip",
-        "size": 5794792,
-        "sha256": "fb73e17e5aab6563512ae7f8700071724029c49583def5b2c4ff4684ae814f35"
+        "name": "Heard_0.1.0-beta.40_x64-portable.zip",
+        "size": 5717049,
+        "sha256": "b72c0623bb53e3eebc1ef3d3c41129a5311bb2c6c2517cc5b35daf602e69f31b"
       },
       {
-        "name": "Heard_0.1.0-beta.39_android-arm64.apk",
-        "size": 17448813,
-        "sha256": "53acad7a9ea52c21039ececf54026124028e975872f75b35fa819fdd0b5d7e20"
+        "name": "Heard_0.1.0-beta.40_android-arm64.apk",
+        "size": 17032366,
+        "sha256": "2029fe81473ff18fbc652af32f60bc6210e1d078e8051cb469396cc9af0f469a"
       },
       {
-        "name": "Heard_0.1.0-beta.39_amd64.AppImage",
-        "size": 85588472,
-        "sha256": "27acf455ade291c911f419fd0a1191e0ee5341255596ca66d13910a348a07b73"
+        "name": "Heard_0.1.0-beta.40_amd64.AppImage",
+        "size": 85502456,
+        "sha256": "3417608b310fc8a79d4530eb53d5382b2a5d2ce2452d076c13047159cff82d16"
       },
       {
-        "name": "Heard_0.1.0-beta.39_amd64.deb",
-        "size": 7317920,
-        "sha256": "5bfedc03f9bbad90eca5bbfb57af48a445fd3378cdc8cdcec0d67881804dcf5c"
+        "name": "Heard_0.1.0-beta.40_amd64.deb",
+        "size": 7220298,
+        "sha256": "f790de49da36cc2a57a64c4896057b7212ca2188018e22eedfa733651122fb87"
+      },
+      {
+        "name": "Heard_0.1.0-beta.40_source.tar.gz",
+        "size": 23019748,
+        "sha256": "0f1adad25d19c8d84240cace797b489f90d12e296e3cf7551250a20c09bd604e"
       },
       {
         "name": "latest.json",
         "size": 2450,
-        "sha256": "dc99f5ac3d441872125fd2e4aa63d0e27b9cff5c9475ecce6ce1e7c184c13ac4"
+        "sha256": "d8bd0494d6a02290181821a44484dea86c23222b94da96d1093af01a73e807a4"
       },
       {
         "name": "SHA256SUMS.txt",
-        "size": 582,
-        "sha256": "1a3bea7ea98d13c53683e7cd31d64f5d73bb01a0f0bee72614c9cc8a2305167c"
+        "size": 682,
+        "sha256": "e713e0b9533a06365b1eb415ddbd88d3fbb3c7735c9f5827586dd65c150bedfa"
       }
     ]
   }
